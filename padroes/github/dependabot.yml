@@ -1,16 +1,21 @@
+# Atualizações automáticas de VERSÃO desligadas por padrão (30/11/2026): ligadas, o Dependabot abre vários PRs
+# de uma vez em cada repositório. `open-pull-requests-limit: 0` desliga só as atualizações de versão; os PRs de
+# correção de segurança dependem de outra opção, nas configurações do repositório.
+# Para religar, aumentar o limite do ecossistema desejado.
 version: 2
 updates:
   - package-ecosystem: "npm"
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
   - package-ecosystem: "nuget"
     directory: "/"
     schedule:
       interval: "weekly"
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+    open-pull-requests-limit: 0
